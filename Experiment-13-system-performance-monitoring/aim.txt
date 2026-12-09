@@ -1,0 +1,2 @@
+Aim:
+To analyse computer system performance by monitoring CPU utilisation, memory usage, disk activity and running processes using the Linux commands top, htop, vmstat, iostat and free.
