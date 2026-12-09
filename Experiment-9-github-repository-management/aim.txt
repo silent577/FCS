@@ -1,0 +1,2 @@
+Aim:
+To create and manage a GitHub repository and synchronise local and remote repositories using basic Git commands.
