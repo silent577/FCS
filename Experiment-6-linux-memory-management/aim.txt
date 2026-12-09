@@ -1,0 +1,1 @@
+Implement Linux memory-management commands. Study free and vmstat, memory-allocation system calls (malloc, sbrk), and analyse how memory is allocated and utilized by running processes.
