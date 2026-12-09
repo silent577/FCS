@@ -1,1 +1,0 @@
-Install, configure and customize the Linux operating system. Understand GCC compiler basics, compile and execute programs, use time stamping, and automate execution using a Makefile.
