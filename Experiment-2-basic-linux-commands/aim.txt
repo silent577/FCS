@@ -1,0 +1,1 @@
+Study basic Linux commands for navigation (ls, cd), file manipulation (cp, mv, rm), viewing files (cat, less), and using whereis, whatis and their options.
