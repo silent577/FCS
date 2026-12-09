@@ -1,0 +1,2 @@
+Aim:
+To create and configure a cloud-based virtual machine on Amazon Web Services (EC2) and perform basic Linux operations on it.
