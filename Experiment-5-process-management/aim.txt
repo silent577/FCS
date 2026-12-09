@@ -1,0 +1,2 @@
+Aim:
+To write programs that create and manage processes using the system calls fork(), exec() and wait(), and to study parent-child relationships and the process life cycle in Linux.
