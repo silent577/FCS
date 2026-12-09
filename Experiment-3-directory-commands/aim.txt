@@ -1,1 +1,0 @@
-Execute directory-oriented Linux commands: cd, pwd, mkdir and rmdir, along with their options.
