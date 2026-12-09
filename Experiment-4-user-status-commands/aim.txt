@@ -1,1 +1,0 @@
-Execute basic and user-status commands such as su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot and clear, along with their options.
