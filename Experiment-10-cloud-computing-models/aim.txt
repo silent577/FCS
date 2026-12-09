@@ -1,1 +1,0 @@
-Understand basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
