@@ -1,0 +1,1 @@
+Analyze computer-system performance by monitoring CPU utilization, memory usage, disk activity and running processes using Linux system-monitoring commands such as top, htop, vmstat, iostat and free.
