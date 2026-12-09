@@ -1,0 +1,2 @@
+Aim:
+To understand the concept of virtualisation by creating and using a virtual machine in a virtualisation environment (Oracle VirtualBox).
